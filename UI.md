@@ -102,3 +102,4 @@ There are some differents when the game is played in 2 players mode.
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/Ui/ui_continue2p.png)
 
+[Back Home](Home)
