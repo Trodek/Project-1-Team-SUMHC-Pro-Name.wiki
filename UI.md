@@ -20,7 +20,7 @@ After the Top Score panel, the main menu appears with an animation that move the
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/Ui/ui_maintitle.png)
 
-If there are more than 2 credits, a second character sprite will apear next to the first one ant he middle text will be "Please push one or two player start button".
+If there are more than 2 credits, a second character sprite will appear behind the first one and the middle text will be "Please push one or two player start button".
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/Ui/ui_maintitle2.coins.png)
 
