@@ -4,7 +4,7 @@
 
 ### Copyright Information
 
-This screen just apear when we switch on the game machine, it shows a message about the use of the game and the copyright law.
+This screen appear when we switch on the game machine, it shows a message about the use of the game and the copyright law.
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/Ui/ui_start_copyright.png)
 
