@@ -1,1 +1,1 @@
-Design and Development of Videogames, Subject: Project 1                                                     UPC 2015-2016
+Design and Development of Videogames, Subject: Project 1.                                                     UPC 2015-2016
