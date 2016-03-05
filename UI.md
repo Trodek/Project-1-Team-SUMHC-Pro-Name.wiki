@@ -35,6 +35,16 @@ This screen, contains the same as the Main Menu with some changes:
 
 ## Game UI
 
+### Game introduction and end.
+
+When you start a new game an UI screen with some introduction story appear:
+
+![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/Ui/UI_intro.png)
+
+When you complete the game another UI screen congratulating appears and restart the game from the first level (with increased difficult)
+
+![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/Ui/ui_endgame.png)
+
 ### Single player
 
 In the followinig image, we can see the in game UI:
@@ -101,5 +111,13 @@ There are some differents when the game is played in 2 players mode.
 * When both players run out of lives, appears the continue UI inside the game, then appears the gameover and returns to the Menu interface sequence:
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/Ui/ui_continue2p.png)
+
+* Save score screen appears inside the game when one of the players run out of lives.
+
+![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/Ui/ui_savescore2p.png)
+
+* When you finish a stage in two players mode, the extra punctuation screen apears like this one:
+
+![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/Ui/ui_stage_clear2p.png)
 
 [Back Home](Home)
