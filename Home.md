@@ -1,5 +1,13 @@
 #Welcome to the Project 1: Team SuperUltraMegaHyperCool Pro Name wiki!
 
+##Index
+
+* [General Analysis](Game Analysis)
+* [Design](Design)
+* [UI](UI)
+* [Audio](Audio)
+* [Art](Art)
+
 ##Game Title
 
 Out Zone
@@ -18,11 +26,3 @@ Out Zone is a never-ending loop game. This means you can play from the first to 
 * Oriol Rodríguez ([GitHub](https://github.com/Eweer)): Code
 * Sergi Pérez ([GitHub](https://github.com/sergipa)): QA
 * Iban Mas ([GitHub](https://github.com/Trodek)): Manager
-
-##Index
-
-* [General Analysis](Game Analysis)
-* [Design](Design)
-* [UI](UI)
-* [Audio](Audio)
-* [Art](Art)
