@@ -38,14 +38,14 @@
 | ---------------- |:-------------:| -----:|
 | **Attack**         | ![](http://i64.tinypic.com/1ykfiu.jpg)   |![](http://i66.tinypic.com/23jjxvs.jpg) |
 
-##Missile Launcher
+##Floating Missile Throwing Thing
 
 |                  | Animation             | Sprite Sheet  |
 | ---------------- |:-------------:| -----:|
 | **Movement**         | ![](http://i65.tinypic.com/30iz2g6.jpg)   |![](http://i64.tinypic.com/1znoqqo.jpg) |
 | **Attack**         | ![](http://i68.tinypic.com/2wf7l10.jpg)   |![](http://i64.tinypic.com/1znoqqo.jpg) |
 
-##Door Turret
+##Weird level 1 little turret
 
 |                  | Animation             | Sprite Sheet  |
 | ---------------- |:-------------:| -----:|
