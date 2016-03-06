@@ -7,3 +7,21 @@
 | **Left**    |   ![](http://i67.tinypic.com/5x8xhu.jpg)    |![](http://i67.tinypic.com/jiygw7.jpg) |
 | **Right**    |   ![](http://i63.tinypic.com/70w2uq.jpg)    |![](http://i63.tinypic.com/rcvp1t.jpg) |
 | **Dead**    |   ![](http://i64.tinypic.com/aakprq.jpg)    |![](http://i63.tinypic.com/1112psn.jpg) |
+
+##Armored Robot
+
+|                  | Animation             | Sprite Sheet  |
+| ---------------- |:-------------:| -----:|
+| **Movement**         | ![](http://i68.tinypic.com/jkkn7a.jpg)   |![](http://i65.tinypic.com/149rpcj.jpg) |
+
+##Wagon Robot
+
+|                  | Animation             | Sprite Sheet  |
+| ---------------- |:-------------:| -----:|
+| **Movement**         | ![](http://i64.tinypic.com/2exlkck.jpg)   |![](http://i68.tinypic.com/10dwosi.jpg) |
+
+##Worm Robot
+
+|                  | Animation             | Sprite Sheet  |
+| ---------------- |:-------------:| -----:|
+| **Movement**         | ![](http://i64.tinypic.com/2exlkck.jpg)   |![](http://i68.tinypic.com/10dwosi.jpg) |
