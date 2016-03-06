@@ -20,4 +20,5 @@
 
 |                  | Animation             | Sprite Sheet  |
 | ---------------- |:-------------:| -----:|
-| **Movement**         | ![](http://i66.tinypic.com/4h4ao0.jpg)   |![](http://i66.tinypic.com/2dm84yf.jpg) |
+| **Movement**         | ![](http://i63.tinypic.com/so1zqt.jpg)   |![](http://i63.tinypic.com/fbhzb8.jpg) |
+| **Attack**         | ![](http://i63.tinypic.com/1rdmrt.jpg)   |![](http://i63.tinypic.com/fbhzb8.jpg) |
