@@ -11,7 +11,7 @@
 
 |         | Animation           | Sprite Sheet  |
 | ---------------- |:-------------:| -----:|
-| **Low Energy**         | ![](http://i63.tinypic.com/35bvwih.jpg) |[](http://i67.tinypic.com/2q83jar.jpg) |
+| **Low Energy**         | ![](http://i63.tinypic.com/35bvwih.jpg) |![](http://i67.tinypic.com/2q83jar.jpg) |
 | **Falling Down**         | ![](http://i64.tinypic.com/ogkrgz.jpg)      |![](http://i65.tinypic.com/29nav5g.jpg) |
 | **Explosion**    |   ![](http://i63.tinypic.com/243i9a1.jpg)    |    ![](http://i68.tinypic.com/icpe3a.jpg) |
 
