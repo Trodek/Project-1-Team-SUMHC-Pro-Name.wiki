@@ -1,0 +1,9 @@
+##Not so basic enemy
+
+|                  | Animation             | Sprite Sheet  |
+| ---------------- |:-------------:| -----:|
+| **Up**         | ![](http://i68.tinypic.com/2qn8k0m.jpg)   |![](http://i65.tinypic.com/2ry36s3.jpg) |
+| **Down**         | ![](http://i63.tinypic.com/2nqxqbt.jpg) |![](http://i68.tinypic.com/4g2nmr.jpg)  |
+| **Left**    |   ![](http://i67.tinypic.com/5x8xhu.jpg)    |![](http://i67.tinypic.com/jiygw7.jpg) |
+| **Right**    |   ![](http://i63.tinypic.com/70w2uq.jpg)    |![](http://i63.tinypic.com/rcvp1t.jpg) |
+| **Dead**    |   ![](http://i64.tinypic.com/aakprq.jpg)    |![](http://i63.tinypic.com/1112psn.jpg) |
