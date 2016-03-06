@@ -36,4 +36,11 @@
 
 |                  | Animation             | Sprite Sheet  |
 | ---------------- |:-------------:| -----:|
-| **Movement**         | ![](http://i64.tinypic.com/1ykfiu.jpg)   |![](http://i66.tinypic.com/23jjxvs.jpg) |
+| **Attack**         | ![](http://i64.tinypic.com/1ykfiu.jpg)   |![](http://i66.tinypic.com/23jjxvs.jpg) |
+
+##Missile Launcher
+
+|                  | Animation             | Sprite Sheet  |
+| ---------------- |:-------------:| -----:|
+| **Movement**         | ![](http://i65.tinypic.com/30iz2g6.jpg)   |![](http://i64.tinypic.com/1znoqqo.jpg) |
+| **Attack**         | ![](http://i68.tinypic.com/2wf7l10.jpg)   |![](http://i64.tinypic.com/1znoqqo.jpg) |
