@@ -2,7 +2,7 @@
 
 #Area 1
 
-![](http://i67.tinypic.com/2qks5xk.jpg)
+![Alt Text](http://i67.tinypic.com/2qks5xk.jpg)
 ***
 #Area 2
  
