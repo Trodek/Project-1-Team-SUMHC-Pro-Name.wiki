@@ -436,7 +436,7 @@ Points: 40000
 
 ##Level Collisions 
 
-As expected, you are not able to walk through all the positions on the map, it depends in the terrain you are. To manage this, a collision system is used. In the following image, you can see how it works for the first 3 levels. The green zone is allowed part, the red zone means that the player collision and cant walk through this parts and the yellow zone represents the holes (if you fall in a hole, you lose a live).
+As expected, you are not able to walk through all the positions on the map, it depends in the terrain you are. To manage this, a collision system is used. In the following image, you can see how it works for the first 3 levels. The green zone is the allowed part, the red zone means that the player collision and cant walk through this parts and the yellow zone represents the holes (if you fall in a hole, you lose a live).
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/Map/collisionMap.jpg)
 
