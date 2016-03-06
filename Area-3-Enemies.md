@@ -14,7 +14,7 @@
 | ---------------- |:-------------:| -----:|
 | **Movement**         | ![](http://i68.tinypic.com/jkkn7a.jpg)   |![](http://i65.tinypic.com/149rpcj.jpg) |
 
-##Wagon Robot
+##Robotic Wagon 
 
 |                  | Animation             | Sprite Sheet  |
 | ---------------- |:-------------:| -----:|
