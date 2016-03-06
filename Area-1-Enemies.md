@@ -44,3 +44,9 @@
 | ---------------- |:-------------:| -----:|
 | **Movement**         | ![](http://i65.tinypic.com/30iz2g6.jpg)   |![](http://i64.tinypic.com/1znoqqo.jpg) |
 | **Attack**         | ![](http://i68.tinypic.com/2wf7l10.jpg)   |![](http://i64.tinypic.com/1znoqqo.jpg) |
+
+##Door Turret
+
+|                  | Animation             | Sprite Sheet  |
+| ---------------- |:-------------:| -----:|
+| **Movement**         | ![](http://i64.tinypic.com/33fb39i.jpg)   |![](http://i64.tinypic.com/2iiu747.jpg) |
