@@ -53,13 +53,13 @@ Hit Points:
 
 * Special Power-ups: 1 hit with any of them.
 
-Drops: No drops
+Drops: No drops.
 
 Points: 390, if its color it’s different from the one in level 1, it gives 200 more points.
 
 
 
-·Commander Unit: 
+**Commander Unit:**
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/2f8469b6a8cfdd7a397ed2e235fa3e8c.png)
 
@@ -67,18 +67,18 @@ This is the second unit we see in this level, it will appear many times later. T
 
 Hit Points: 
 
-Blaster: 1 hit without any upgrades.
+* Blaster: 1 hit without any upgrades.
 
-Triple-shot: 2 hits if not upgraded, 1 hit with any upgrade.
+* Triple-shot: 2 hits if not upgraded, 1 hit with any upgrade.
 
-Special Power-ups: 1 hit with any of them.
+* Special Power-ups: 1 hit with any of them.
 
 Drops: This unit can drop any item, it commonly drops P and B. As explained in the basic items section, if your weapon is fully upgraded it won’t drop P items. The most common drop is B. It has a very small chance of dropping Special Items, it can drop any of them.
 
 Points: 490
 
 
-·Small_Turret: 
+**Small_Turret:** 
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/75d54c446ef13b677015a7c78879e62d.png)
 
@@ -86,18 +86,18 @@ This is the third type of enemy we find as we progress through the first level. 
 
 Hit Points:
 
-Blaster: 0 upgrades 2 hit/ 1 Upgrade 2 hit /2 Upgrade 1 hit
+* Blaster: 0 upgrades 2 hit/ 1 Upgrade 2 hit /2 Upgrade 1 hit
 
-Triple-Shot: 0 upgrades 3 hit/ 1 Upgrade 3 hit /2 Upgrade 2 hit
+* Triple-Shot: 0 upgrades 3 hit/ 1 Upgrade 3 hit /2 Upgrade 2 hit
 
-Special Power-ups: 1 hit with all of them.
+* Special Power-ups: 1 hit with all of them.
 
-Drops: No drops
+Drops: No drops.
 
 Points: 410
 
 
-·Enemy Transport Truck:
+**Enemy Transport Truck:**
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/25557f83c80ba690fd9fc964c923806f.png)
 
@@ -105,18 +105,18 @@ This is the 4th unit we find through the first level, this truck moves from the 
 
 Hit Points: 
 
-Blaster: 0 upgrades 20 hits /1 Upgrade 16 hits / 2 Upgrade 11 hits
+* Blaster: 0 upgrades 20 hits /1 Upgrade 16 hits / 2 Upgrade 11 hits
 
-Triple-shot: 0 upgrades 30 hits /1 Upgrade 25 hits / 2 Upgrade 20 hits
+* Triple-shot: 0 upgrades 30 hits /1 Upgrade 25 hits / 2 Upgrade 20 hits
 
-Special Power-ups: You cannot get any special weapon at this point in the game, it only appears in the first level so we cannot test how many hits it takes.
+* Special Power-ups: You cannot get any special weapon at this point in the game, it only appears in the first level so we cannot test how many hits it takes.
 
 Drops: No drops.
 
 Points: 10 per hit
 
 
-·Big turret:
+**Big turret:**
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/714288eeb532d9491917a727ea5310d0.png)
 
@@ -124,18 +124,18 @@ As many enemies in this game, this turret only appears in the first level. It st
 
 Hit Points:
 
-Blaster: 0 upgrades 10 hits /1 Upgrade 6 hits / 2 Upgrade 2 hits
+* Blaster: 0 upgrades 10 hits /1 Upgrade 6 hits / 2 Upgrade 2 hits
 
-Triple-shot: 0 upgrades 17 hits /1 Upgrade 12 hits / 2 Upgrade 7 hits
+* Triple-shot: 0 upgrades 17 hits /1 Upgrade 12 hits / 2 Upgrade 7 hits
 
-Special Power-ups: You cannot get any special weapon at this point in the game, it only appears in the first level so we cannot test how many hits it takes.
+* Special Power-ups: You cannot get any special weapon at this point in the game, it only appears in the first level so we cannot test how many hits it takes.
 
 Drops: No drops.
 
 Points: 810
 
 
-·Floating Missile Throwing Thing:
+**Floating Missile Throwing Thing:**
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/87e955fd8aa2300a4208e4cb16fa560e.png)
   
@@ -143,17 +143,17 @@ This is one of the weirdest enemies in the game, it moves following a path (oval
 
 Hit Points:
 
-Blaster: 0 upgrades 4 hits /1 Upgrade 2 hits / 2 Upgrade 1 hits
+* Blaster: 0 upgrades 4 hits /1 Upgrade 2 hits / 2 Upgrade 1 hits
 
-Triple-shot: 0 upgrades 7hits /1 Upgrade 4 hits / 2 Upgrade 2 hits
+* Triple-shot: 0 upgrades 7hits /1 Upgrade 4 hits / 2 Upgrade 2 hits
 
-Special Power-ups: You cannot get any special weapon at this point in the game, it only appears in the first level so we cannot test how many hits it takes.
+* Special Power-ups: You cannot get any special weapon at this point in the game, it only appears in the first level so we cannot test how many hits it takes.
 
 Drops: No drops.
 
 Points: 1490
 
-·Weird level 1 little turret:  
+**Weird level 1 little turret:** 
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/874e3597d428c487d95bab92068a5f41.png)
 
@@ -161,18 +161,18 @@ Another tower in the first level, this one cannot move, but it shoots at a high 
 
 Hit Points:
 
-Blaster: 0 upgrades 5 hits /1 Upgrade 2 hits / 2 Upgrade 1 hits
+* Blaster: 0 upgrades 5 hits /1 Upgrade 2 hits / 2 Upgrade 1 hits
 
-Triple-shot: 0 upgrades 10hits /1 Upgrade 5 hits / 2 Upgrade 2 hits
+* Triple-shot: 0 upgrades 10hits /1 Upgrade 5 hits / 2 Upgrade 2 hits
 
-Special Power-ups: You cannot get any special weapon at this point in the game, it only appears in the first level so we cannot test how many hits it takes.
+* Special Power-ups: You cannot get any special weapon at this point in the game, it only appears in the first level so we cannot test how many hits it takes.
 
 Drops: No drops.
 
 Points: 290
 
 
-BOSS 1
+**BOSS 1**
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/43a9b09822df7e189e0798935af3c0a4.png)
 
@@ -180,42 +180,43 @@ This is the first boss of the game, it consist of four enemies that move upward 
 
 The mechanic of this boss is pretty simple, you just have to dodge the bullets they shoot at you and you have to shoot at them until they explode. You will notice they have low HP when they are on fire.
 The recommended strategy for this boss is having equipped the triple-shot weapon, because you can hit many of them with it. Using bombs also helps, because they do damage to all enemies that are on screen.
+
 Hit Points:
 
-Blaster: 0 upgrades 33 hits to make it burn, then 18 to kill it/ 1 upgrade 25 to make it burn, then 15 to kill it/ 2 upgrades 21 hits to make it burn, then 12 to kill it.
+* Blaster: 0 upgrades 33 hits to make it burn, then 18 to kill it/ 1 upgrade 25 to make it burn, then 15 to kill it/ 2 upgrades 21 hits to make it burn, then 12 to kill it.
 
-Triple-shot: 0 upgrades 100 hits to make it burn, then 32 to kill it /1 Upgrade65 hits to make it burn, then 24 to kill it. / 2 Upgrade 64 hits to make it burn, then 21 to kill it.
+* Triple-shot: 0 upgrades 100 hits to make it burn, then 32 to kill it /1 Upgrade65 hits to make it burn, then 24 to kill it. / 2 Upgrade 64 hits to make it burn, then 21 to kill it.
 
-Special Power-ups: You cannot get any special weapon at this point in the game, it only appears in the first level so we cannot test how many hits it takes.
+* Special Power-ups: You cannot get any special weapon at this point in the game, it only appears in the first level so we cannot test how many hits it takes.
 
 Points: 6730 per enemy
 
 
 
--LEVEL 2
+###LEVEL 2
 
-·Basic Unit
+**Basic Unit**
 
-·Commander
+**Commander**
 
-·Orange Robot Knight:
+**Orange Robot Knight:**
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/fa50fc1d8b3b9de5f2e5f83f59866937.png)
 
 It just moves through a certain path and shoots when the player is in front of it.
 
 Hit Points:
-Blaster: 0 upgrades 10 hits /1 Upgrade 5 hits / 2 Upgrade 2 hits
+* Blaster: 0 upgrades 10 hits /1 Upgrade 5 hits / 2 Upgrade 2 hits
 
-Triple-shot: 0 upgrades 15hits /1 Upgrade 10 hits / 2 Upgrade 5 hits
+* Triple-shot: 0 upgrades 15hits /1 Upgrade 10 hits / 2 Upgrade 5 hits
 
-Special Power-ups: You cannot get any special weapon at this point in the game, it only appears in the first level so we cannot test how many hits it takes.
+* Special Power-ups: You cannot get any special weapon at this point in the game, it only appears in the first level so we cannot test how many hits it takes.
 
 Drops: No drops.
 
 Points: 430
 
-·Blue Robot
+**Blue Robot:**
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/6c6acc6559d494a3e5b2e9edd6cdb6e7.png)
  
@@ -223,17 +224,17 @@ It will either move in a fixed path or come out from the sides of the screen and
 
 Hit Points:
 
-Blaster: 0 upgrades 8 hits /1 Upgrade 5 hits / 2 Upgrade 2 hits
+* Blaster: 0 upgrades 8 hits /1 Upgrade 5 hits / 2 Upgrade 2 hits
 
-Triple-shot: 0 upgrades 12hits /1 Upgrade 8 hits / 2 Upgrade 4 hits
+* Triple-shot: 0 upgrades 12hits /1 Upgrade 8 hits / 2 Upgrade 4 hits
 
-Special Power-ups: 1 hit with all of them.
+* Special Power-ups: 1 hit with all of them.
 
 Drops: No drops.
 
 Points: 430
 
-·Commander of Blue Robots:
+**Commander of Blue Robots:**
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/dd3a16d04bb65c581bceae9b19aff3a1.png)
 
@@ -241,18 +242,18 @@ Same behavior as the normal version.
 
 Hit Points:
 
-Blaster: 0 upgrades 8 hits /1 Upgrade 5 hits / 2 Upgrade 2 hits
+* Blaster: 0 upgrades 8 hits /1 Upgrade 5 hits / 2 Upgrade 2 hits
 
-Triple-shot: 0 upgrades 12hits /1 Upgrade 8 hits / 2 Upgrade 4 hits
+* Triple-shot: 0 upgrades 12hits /1 Upgrade 8 hits / 2 Upgrade 4 hits
 
-Special Power-ups: 1 hit with all of them.
+* Special Power-ups: 1 hit with all of them.
 
 Drops: This unit can drop any item, it commonly drops P and B. As explained in the basic items section, if your weapon is fully upgraded it won’t drop P items. The most common drop is B. It has a very small chance of dropping Special Items, it can drop any of them.
 
 Points: 530
 
 
-·Friendly looking robot with ball-wheels
+**Friendly looking robot with ball-wheels:**
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/03d908c1ed4df5c597abfe867120b2a5.png)
 
@@ -260,17 +261,17 @@ This enemy is extremely fast, but it doesn’t shoot very fast. It just follows 
 
 Hit Points:
 
-Blaster: 0 upgrades 1 hits /1 Upgrade 1 hits / 2 Upgrade 1 hits
+* Blaster: 0 upgrades 1 hits /1 Upgrade 1 hits / 2 Upgrade 1 hits
 
-Triple-shot: 0 upgrades 2hits /1 Upgrade 1 hits / 2 Upgrade 1 hits
+* Triple-shot: 0 upgrades 2hits /1 Upgrade 1 hits / 2 Upgrade 1 hits
 
-Special Power-ups: 1 hit with all of them.
+* Special Power-ups: 1 hit with all of them.
 
-Drops: No drops
+Drops: No drops.
 
 Points: 130
 
-·Big Tank
+**Big Tank:**
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/f0a51d474a54744ab31c5a517352cea1.png)
  
@@ -278,17 +279,17 @@ This enemy looks like it should be able to take many hits, but it doesn’t, the
 
 Hit Points:
 
-Blaster: 0 upgrades 7 hits /1 Upgrade 5 hits / 2 Upgrade 4 hits
+* Blaster: 0 upgrades 7 hits /1 Upgrade 5 hits / 2 Upgrade 4 hits
 
-Triple-shot: 0 upgrades 14hits /1 Upgrade 10 hits / 2 Upgrade 7 hits
+* Triple-shot: 0 upgrades 14hits /1 Upgrade 10 hits / 2 Upgrade 7 hits
 
-Special Power-ups: 1 hit with all of them.
+* Special Power-ups: 1 hit with all of them.
 
-Drops: No drops
+Drops: No drops.
 
 Points: 820
 
-BOSS 2
+**BOSS 2**
 
 ![](https://github.com/Trodek/Project-1-Team-SUMHC-Pro-Name/blob/master/Sprites/imatges%20design%20wiki/05a74e519d4d0a7eb617132550062e88.png)
 
@@ -299,19 +300,19 @@ The best strategy is not moving from the middle of the screen and using bombs to
 
 Hit Points:
 
-Blaster: 0 upgrades 125 hits /1 Upgrade 100 hits / 2 Upgrade 75 hits
+* Blaster: 0 upgrades 125 hits /1 Upgrade 100 hits / 2 Upgrade 75 hits
 
-Triple-shot: 0 upgrades 250>x>200 hits /1 Upgrade 150 hits / 2 Upgrade 90 hits
+* Triple-shot: 0 upgrades 250>x>200 hits /1 Upgrade 150 hits / 2 Upgrade 90 hits
 
-Special Power-ups: Around 20 super ball hits.
+* Special Power-ups: Around 20 super ball hits.
 
 Points: 22070
 
 
 
--LEVEL 3
+###LEVEL 3
 
-·Not so basic enemy
+**Not so basic enemy:**
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/966bc99640f738a4b812bf92101a2d6d.png)
 
@@ -319,17 +320,17 @@ This enemy is based on the very basic one, the difference is that this one has n
 
 Hit Points: 
 
-Blaster: 1 hit without any upgrades.
+* Blaster: 1 hit without any upgrades.
 
-Triple-shot: 2 hits if not upgraded, 1 hit with any upgrade.
+* Triple-shot: 2 hits if not upgraded, 1 hit with any upgrade.
 
-Special Power-ups: 1 hit with any of them.
+* Special Power-ups: 1 hit with any of them.
 
-Drops: No drops
+Drops: No drops.
 
 Points: 430
 
-·Not so basic commander
+**Not so basic commander:**
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/e4d2b696a6adcc56b7efa26085a1a13a.png)
 
@@ -337,17 +338,17 @@ Same behavior as the basic one.
 
 Hit Points: 
 
-Blaster: 1 hit without any upgrades.
+* Blaster: 1 hit without any upgrades.
 
-Triple-shot: 2 hits if not upgraded, 1 hit with any upgrade.
+* Triple-shot: 2 hits if not upgraded, 1 hit with any upgrade.
 
-Special Power-ups: 1 hit with any of them.
+* Special Power-ups: 1 hit with any of them.
 
 Drops: This unit can drop any item, it commonly drops P and B. As explained in the basic items section, if your weapon is fully upgraded it won’t drop P items. The most common drop is B. It has a very small chance of dropping Special Items, it can drop any of them.
 
 Points: 530
 
-·Armored robot
+**Armored robot:**
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/4a66dbb3f0be67404602abfe42db86ee.png)
  
@@ -355,20 +356,17 @@ This enemy has 2 phases. In the first one it has the armor on, and it shoots one
 
 Hit Points:
 
-Blaster: 0 upgrades 13 hits /1 Upgrade 10 hits / 2 Upgrade 7 hits
+* Blaster: 0 upgrades 13 hits /1 Upgrade 10 hits / 2 Upgrade 7 hits
 
-Triple-shot: 0 upgrades 20 hits /1 Upgrade 15 hits / 2 Upgrade 12 hits
+* Triple-shot: 0 upgrades 20 hits /1 Upgrade 15 hits / 2 Upgrade 12 hits
 
-Special Power-ups: 
+* Special Power-ups: Around 2 seconds of super burner. 3 Super ball spins.
 
-Around 2 seconds of super burner.
-3 Super ball spins.
-
-Drops: No drops
+Drops: No drops.
 
 Points: 500 
 
-·Robotic wagon
+**Robotic wagon:**
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/ac0a994ce94154def709057378d777d6.png)
 
@@ -376,20 +374,17 @@ Like other enemies we’ve seen, this one follows a path, in this case we can ac
 
 Hit Points:
 
-Blaster: 0 upgrades 9 hits /1 Upgrade 7 hits / 2 Upgrade 5 hits
+* Blaster: 0 upgrades 9 hits /1 Upgrade 7 hits / 2 Upgrade 5 hits
 
-Triple-shot: 0 upgrades 15 hits /1 Upgrade 10 hits / 2 Upgrade 7 hits
+* Triple-shot: 0 upgrades 15 hits /1 Upgrade 10 hits / 2 Upgrade 7 hits
 
-Special Power-ups: 
+* Special Power-ups: Around 1 second of super burner. 3 Super ball spins.
 
-Around 1 second of super burner.
-
-3 Super ball spins.
-Drops: No drops
+Drops: No drops.
 
 Points: 1310
 
-·Worm robot:
+**Worm robot:**
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/3a49be971fa3994d5c25ebeb54325afe.png)
 
@@ -397,21 +392,17 @@ This enemy spins around the floor and shoots at the player with every module.
 
 Hit Points: 
 
-Blaster: 0 upgrades 8 hits /1 Upgrade 6 hits / 2 Upgrade 5 hits
+* Blaster: 0 upgrades 8 hits /1 Upgrade 6 hits / 2 Upgrade 5 hits
 
-Triple-shot: 0 upgrades 13 hits /1 Upgrade 10 hits / 2 Upgrade 7 hits
+* Triple-shot: 0 upgrades 13 hits /1 Upgrade 10 hits / 2 Upgrade 7 hits
 
-Special Power-ups: 
+* Special Power-ups: Around 1 second of super burner. 2 Super ball spins, 1 if you hit multiple modules at once.
 
-Around 1 second of super burner.
-
-2 Super ball spins, 1 if you hit multiple modules at once.
-
-Drops: No drops
+Drops: No drops.
 
 Points: 1850
 
-BOSS 3
+**BOSS 3**
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/3539cd74e9ceddfca1b479fb87a5421f.png)
 
@@ -422,15 +413,11 @@ As a special feature, the fight starts with the boss cutting a piece of the floo
 
 Hit Points: 
 
-Blaster: 0 upgrades 50 hits /1 Upgrade 38 hits / 2 Upgrade 26 hits
+* Blaster: 0 upgrades 50 hits /1 Upgrade 38 hits / 2 Upgrade 26 hits
 
-Triple-shot: 0 upgrades 102 hits /1 Upgrade 73 hits / 2 Upgrade 51 hits
+* Triple-shot: 0 upgrades 102 hits /1 Upgrade 73 hits / 2 Upgrade 51 hits
 
-Special Power-ups: 
-
-Over 10 seconds of super burner.
-
-15 Super ball spins.
+* Special Power-ups: Over 10 seconds of super burner. 15 Super ball spins.
 
 Points: 40000
 
