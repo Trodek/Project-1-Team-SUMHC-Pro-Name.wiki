@@ -24,3 +24,16 @@
 | ---------------- |:-------------:| -----:|
 | **Movement**         | ![](http://i67.tinypic.com/bikv92.jpg)   |![](http://i66.tinypic.com/2uqgmrr.jpg) |
 | **Dead**    |   ![](http://i63.tinypic.com/23tli76.jpg)    |![](http://i66.tinypic.com/2uqgmrr.jpg) |
+
+##Truck
+
+|                  | Animation             | Sprite Sheet  |
+| ---------------- |:-------------:| -----:|
+| **Movement**         | ![](http://i67.tinypic.com/35iwq46.jpg)   |![](http://i64.tinypic.com/15pomy1.jpg) |
+
+
+##Big Turret
+
+|                  | Animation             | Sprite Sheet  |
+| ---------------- |:-------------:| -----:|
+| **Movement**         | ![](http://i64.tinypic.com/1ykfiu.jpg)   |![](http://i66.tinypic.com/23jjxvs.jpg) |
