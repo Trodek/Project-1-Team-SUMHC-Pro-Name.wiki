@@ -15,30 +15,31 @@ The second weapon shoots 3 bullets in a cone in front of the player, this weapon
 Each time you shoot, you consume your ENERGY bar, this bar is constantly decreasing, and when it’s depleted the character dies. You can recharge this bar with 2 items (see below).
 
 There are two types of items:
-Basic items: 
+
+**Basic items:**
 
 The C item, as we explained above switches your weapon between the blaster and the triple-shot weapon.
 The P item, increases the damage of your weapon, you can upgrade it 2 times, once you have maxed the damage of the weapon you will no longer get P item.
 The B item, this power up lets you use your secondary key, this key lets you throw a bomb that deals damage to all enemies that are on the screen, the maximum number of bombs is 10.
 The E item, this item restores the energy of the character. The character current energy can be seen at the top left corner of the screen.
 
-Special Items:
+**Special Items:**
 
-RED: This item will give the player one extra life.
+* RED: This item will give the player one extra life.
 
-WHITE: This item will grant the player a shield, the character will be able to take one additional hit.
+* WHITE: This item will grant the player a shield, the character will be able to take one additional hit.
 
-GREEN: The player maximum energy will be increased by 30%.
+* GREEN: The player maximum energy will be increased by 30%.
 
-BLUE: The character speed will increase by 50%.
+* BLUE: The character speed will increase by 50%.
 
-YELLOW: This item will give a new weapon called “SUPER BURNER”. This item is a flame thrower that has a great area of damage and deals a lot of damage to enemies.
+* YELLOW: This item will give a new weapon called “SUPER BURNER”. This item is a flame thrower that has a great area of damage and deals a lot of damage to enemies.
 
-PINK: This item will give the player a weapon called “SUPER BALL”. This weapon might be the best in the game, what it does is rotate around the player while you are pressing the shoot button, when you release it the ball will quickly be released forward.
+* PINK: This item will give the player a weapon called “SUPER BALL”. This weapon might be the best in the game, what it does is rotate around the player while you are pressing the shoot button, when you release it the ball will quickly be released forward.
 
--LEVEL 1
+###LEVEL 1
 
-·Basic Unit:
+**Basic Unit:**
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/imatges%20design%20wiki/ac36a2db95cd6e0dcbacab831c5db5b6.png) 
 
@@ -46,11 +47,11 @@ This is the most basic unit in the game. This enemy, like many others that appea
 
 Hit Points: 
 
-Blaster: 1 hit without any upgrades.
+* Blaster: 1 hit without any upgrades.
 
-Triple-shot: 2 hits if not upgraded, 1 hit with any upgrade.
+* Triple-shot: 2 hits if not upgraded, 1 hit with any upgrade.
 
-Special Power-ups: 1 hit with any of them.
+* Special Power-ups: 1 hit with any of them.
 
 Drops: No drops
 
