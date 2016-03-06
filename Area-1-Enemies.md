@@ -1,4 +1,4 @@
-##Green Soldier Enemy
+##Basic Unit
 
 |                  | Animation             | Sprite Sheet  |
 | ---------------- |:-------------:| -----:|
@@ -6,5 +6,15 @@
 | **Down**         | ![](http://i64.tinypic.com/2wgdt0z.jpg) |![](http://i63.tinypic.com/fe1hch.jpg)  |
 | **Left**    |   ![](http://i64.tinypic.com/155m39c.jpg)    |![](http://i67.tinypic.com/2jagrwx.jpg) |
 | **Right**    |   ![](http://i68.tinypic.com/29vewye.jpg)    |![](http://i64.tinypic.com/23rtq9g.jpg) |
-| **Attack**    |   ![](http://i68.tinypic.com/29vewye.jpg)    |![](http://i64.tinypic.com/23rtq9g.jpg) |
 | **Dead**    |   ![](http://i64.tinypic.com/aakprq.jpg)    |![](http://i63.tinypic.com/1112psn.jpg) |
+
+##Commander Unit
+
+|                  | Animation             | Sprite Sheet  |
+| ---------------- |:-------------:| -----:|
+| **Up**         | ![](http://i63.tinypic.com/yiddu.jpg)   |![](http://i63.tinypic.com/332p20l.jpg) |
+| **Down**         | ![](http://i66.tinypic.com/2ynfnlw.jpg) |![](http://i68.tinypic.com/fvcvwk.jpg)  |
+| **Left**    |   ![](http://i66.tinypic.com/73dzbt.jpg)    |![](http://i68.tinypic.com/fvhc0n.jpg) |
+| **Right**    |   ![](http://i63.tinypic.com/2ilbqe0.jpg)    |![](http://i63.tinypic.com/dddpa0.jpg) |
+| **Dead**    |   ![](http://i64.tinypic.com/aakprq.jpg)    |![](http://i63.tinypic.com/1112psn.jpg) |
+
