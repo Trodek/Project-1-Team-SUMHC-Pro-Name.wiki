@@ -1,8 +1,11 @@
 # Game Analysis
 
 _"What is my mission?"_
+
 _"Destroy all of them."_
+
 _"That's it? Do we have a plan? Maps? Any indication of the enemy's numbers, position or weaknesses?"_
+
 _What do I look like, a robotics expert? Just shoot them, you'll figure it out."_  - Took from [vgjunk](retrovania-vgjunk.blogspot.com.es)
 
 In august 1990 Toaplan released Out Zone, a run and gun with vertical scroll where the player took control of a soldier, who has to fight countless aliens and killing their chief before progressing to the next level. It has a total of seven increasingly difficult levels. It also included a multiplayer feature where the players must coordinate pretty well for doing what one man was supposed to do.
