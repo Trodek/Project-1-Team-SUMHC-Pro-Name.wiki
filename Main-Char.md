@@ -15,3 +15,10 @@
 | **Falling Down**         | ![](http://i64.tinypic.com/ogkrgz.jpg)      |![](http://i65.tinypic.com/29nav5g.jpg) |
 | **Explosion**    |   ![](http://i63.tinypic.com/243i9a1.jpg)    |    ![](http://i68.tinypic.com/icpe3a.jpg) |
 
+##Single shot Weapon
+
+|         | Animation           | Sprite Sheet  |
+| ---------------- |:-------------:| -----:|
+| **Basic**         | ![](http://i65.tinypic.com/317awz8.jpg) |![](http://i68.tinypic.com/2wqbjnl.jpg) |
+| **Power 1**         | ![](http://i68.tinypic.com/inrby9.jpg)      |![](http://i64.tinypic.com/20qx8pe.jpg) |
+| **Power 2**    |   ![](http://i63.tinypic.com/117zjfs.jpg)    |    ![](http://i65.tinypic.com/311uzw6.jpg) |
