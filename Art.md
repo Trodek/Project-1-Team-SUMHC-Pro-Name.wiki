@@ -8,7 +8,7 @@ Images of full area maps of the game: [Game Maps](https://github.com/Trodek/Proj
 
 ##Main character Art
 
-Full animations of main char with te respective tile sheet: [Main Char Art](https://github.com/Trodek/Project-1-Team-SUMHC-Pro-Name/wiki/Main-Char)
+Full animations of main char with the respective sprite sheet: [Main Char Art](https://github.com/Trodek/Project-1-Team-SUMHC-Pro-Name/wiki/Main-Char)
 
 ##Enemies Art
 
