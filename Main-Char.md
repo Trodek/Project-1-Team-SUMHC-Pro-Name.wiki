@@ -10,7 +10,7 @@
 
 |         | Animation           | Sprite Sheet  |
 | ---------------- |:-------------:| -----:|
-| **Up**         | ![](http://i63.tinypic.com/14kkshz.jpg) |![](http://i67.tinypic.com/2q83jar.jpg) |
-| **Down**         | ![](http://i64.tinypic.com/ogkrgz.jpg)      |![](http://i65.tinypic.com/29nav5g.jpg) |
-| **Left**    |   ![](http://i63.tinypic.com/243i9a1.jpg)    |    ![](http://i68.tinypic.com/icpe3a.jpg) |
-| **Right**    |   ![](http://i63.tinypic.com/243i9a1.jpg)    |    ![](http://i68.tinypic.com/icpe3a.jpg) |
+| **Up**         | ![](http://i64.tinypic.com/15chs03.jpg) |![](http://i65.tinypic.com/33vkfgj.jpg) |
+| **Down**         | ![](http://i68.tinypic.com/166y71y.jpg)      |![](http://i65.tinypic.com/dqqdrb.jpg) |
+| **Left**    |   ![](http://i64.tinypic.com/331ps8m.jpg)    |    ![](http://i66.tinypic.com/2uicfhv.jpg) |
+| **Right**    |   ![](http://i65.tinypic.com/ae740i.jpg)    |    ![](http://i68.tinypic.com/30xkah2.jpg) |
