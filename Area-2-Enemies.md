@@ -3,3 +3,21 @@
 |                  | Animation             | Sprite Sheet  |
 | ---------------- |:-------------:| -----:|
 | **Movement**         | ![](http://i66.tinypic.com/2z585t2.jpg)   |![](http://i63.tinypic.com/2nh1gfc.jpg) |
+
+##Purple Flying Robot
+
+|                  | Animation             | Sprite Sheet  |
+| ---------------- |:-------------:| -----:|
+| **Movement**         | ![](http://i65.tinypic.com/2n6rkle.jpg)   |![](http://i66.tinypic.com/4juxoj.jpg) |
+
+##Red Flying Robot
+
+|                  | Animation             | Sprite Sheet  |
+| ---------------- |:-------------:| -----:|
+| **Movement**         | ![](http://i63.tinypic.com/1zlw2sn.jpg)   |![](http://i66.tinypic.com/vmwy04.jpg) |
+
+##Red Flying Robot
+
+|                  | Animation             | Sprite Sheet  |
+| ---------------- |:-------------:| -----:|
+| **Movement**         | ![](http://i66.tinypic.com/4h4ao0.jpg)   |![](http://i66.tinypic.com/2dm84yf.jpg) |
