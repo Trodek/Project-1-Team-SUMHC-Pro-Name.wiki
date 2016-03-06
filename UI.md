@@ -92,7 +92,7 @@ Then, a Top score screen will appear, and if you are one in the top, your score 
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/Ui/ui_topscores.png)
 
-Finally, a continue screen will appear and let you continue from the last check point uisng an available credit or inserting a coin (dependig on that the message in the top area for player one will change as described for the second player opitions)
+Finally, a continue screen will appear and let you continue from the last check point uisng an available credit or inserting a coin (dependig on that the message in the top area for player one will change as described for the second player options)
 
 ![](https://raw.githubusercontent.com/Trodek/Project-1-Team-SUMHC-Pro-Name/master/Sprites/Ui/ui_continue.png)
 
