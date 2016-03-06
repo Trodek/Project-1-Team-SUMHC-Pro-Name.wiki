@@ -50,3 +50,11 @@
 |                  | Animation             | Sprite Sheet  |
 | ---------------- |:-------------:| -----:|
 | **Movement**         | ![](http://i64.tinypic.com/33fb39i.jpg)   |![](http://i64.tinypic.com/2iiu747.jpg) |
+
+##Mazurka (Boss)
+
+|                  | Animation             | Sprite Sheet  |
+| ---------------- |:-------------:| -----:|
+| **Idle**         | ![](http://i65.tinypic.com/2eg4k7a.jpg)   |![](http://i64.tinypic.com/33m3681.jpg) |
+| **Movement**         | ![](http://i65.tinypic.com/9uurkl.jpg)   |![](http://i64.tinypic.com/33m3681.jpg) |
+| **Damaged**         | ![](http://i66.tinypic.com/2195abs.jpg)   |![](http://i64.tinypic.com/33m3681.jpg) |
