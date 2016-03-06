@@ -1,3 +1,5 @@
+In august 1990 Toaplan released Out Zone, a run and gun with vertical scroll where the player took control of a soldier, who has to fight countless aliens and killing their chief before progressing to the next level. It has a total of seven increasingly difficult levels. It also included a multiplayer feature where the players must coordinate pretty well for doing what one man was supposed to do.
+
 Out Zone's genre was nothing new. It was a booming genre; videogames' companies were trying to get the lead, like Williams with his "Smash TV" game or SNK Playmore's "Ikari Warriors", released the same year as Out Zone. But it was a success, it brought the system as it's maximum potential. It has a perfect score of five over five 
 in [arcade-museum](http://www.arcade-museum.com/game_detail.php?game_id=8940)
 
