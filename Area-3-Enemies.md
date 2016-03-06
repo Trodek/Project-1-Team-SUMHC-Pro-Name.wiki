@@ -25,3 +25,9 @@
 |                  | Animation             | Sprite Sheet  |
 | ---------------- |:-------------:| -----:|
 | **Movement**         | ![](http://i64.tinypic.com/efnxo0.jpg)   |![](http://i66.tinypic.com/28lvo02.jpg) |
+
+##Nightmare
+
+|                  | Animation             | Sprite Sheet  |
+| ---------------- |:-------------:| -----:|
+| **Attack**         | ![](http://i67.tinypic.com/2w6yru9.jpg)   |![](http://i64.tinypic.com/eq2mgj.jpg) |
