@@ -4,4 +4,4 @@
 
 ##Main char Art
 
-[Main Char](Main Char)
+[Main Char](https://github.com/Trodek/Project-1-Team-SUMHC-Pro-Name/wiki/Main-Char)
