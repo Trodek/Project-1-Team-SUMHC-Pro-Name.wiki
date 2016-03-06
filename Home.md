@@ -1,4 +1,4 @@
-#Welcome to the Project 1: Team SuperUltraMegaHyperCool Pro Name wiki!
+#Welcome to the Project 1: SuperUltraMegaHyperCool Pro Name Team wiki!
 
 ##Index
 
