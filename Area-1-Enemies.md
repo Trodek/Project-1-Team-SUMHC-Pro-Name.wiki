@@ -18,3 +18,9 @@
 | **Right**    |   ![](http://i63.tinypic.com/2ilbqe0.jpg)    |![](http://i63.tinypic.com/dddpa0.jpg) |
 | **Dead**    |   ![](http://i64.tinypic.com/aakprq.jpg)    |![](http://i63.tinypic.com/1112psn.jpg) |
 
+##Small Turret
+
+|                  | Animation             | Sprite Sheet  |
+| ---------------- |:-------------:| -----:|
+| **Movement**         | ![](http://i67.tinypic.com/bikv92.jpg)   |![](http://i66.tinypic.com/2uqgmrr.jpg) |
+| **Dead**    |   ![](http://i63.tinypic.com/23tli76.jpg)    |![](http://i66.tinypic.com/2uqgmrr.jpg) |
