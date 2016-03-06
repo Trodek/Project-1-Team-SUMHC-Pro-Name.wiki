@@ -22,3 +22,10 @@
 | ---------------- |:-------------:| -----:|
 | **Movement**         | ![](http://i63.tinypic.com/so1zqt.jpg)   |![](http://i63.tinypic.com/fbhzb8.jpg) |
 | **Attack**         | ![](http://i63.tinypic.com/1rdmrt.jpg)   |![](http://i63.tinypic.com/fbhzb8.jpg) |
+
+##Death Tank (Boss)
+
+|                  | Animation             | Sprite Sheet  |
+| ---------------- |:-------------:| -----:|
+| **Movement**         | ![](http://i67.tinypic.com/wvsrhe.jpg)   |![](http://i68.tinypic.com/f1gqo8.jpg) |
+| **Machine Gun Attack**         | ![](http://i65.tinypic.com/33w71o3.jpg)   |![](http://i68.tinypic.com/f1gqo8.jpg) |
